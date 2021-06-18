@@ -1,0 +1,12 @@
+## Welcome to the Ancient Debris Barter Datapack wiki!
+
+_Ancient Debris Barter_ is a Datapack designed for the [Advanced Netherite](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite) mod made by Autovw.
+This Datapack adds in a very low chance on obtaining up to 2 Ancient Debris from bartering with piglins.
+
+#### 💾 Download Datapack:
+* [1.16.2 / 1.16.5]()
+
+#### ❔ How to install Datapack:
+Put the downloaded _.zip_ file inside: ``C:\Users\{USER}\AppData\Roaming\.minecraft\saves\{WORLD}\datapacks\``.
+
+Upon joining the world trigger the ``/reload`` command and the Datapack should enable itself.
