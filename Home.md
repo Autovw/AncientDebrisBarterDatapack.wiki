@@ -4,6 +4,7 @@ _Ancient Debris Barter_ is a Datapack designed for the [Advanced Netherite](http
 This Datapack adds in a very low chance on obtaining up to 2 Ancient Debris from bartering with piglins.
 
 #### 💾 Download Datapack:
+* [1.17+](https://github.com/Autovw/AncientDebrisBarterDatapack/releases/tag/1.0-1.17)
 * [1.16.2 / 1.16.5](https://github.com/Autovw/AncientDebrisBarterDatapack/releases/tag/1.0-1.16)
 
 #### ❔ How to install Datapack:
