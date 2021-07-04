@@ -1,3 +1,4 @@
+![Banner](https://i.postimg.cc/9X4B3tRN/1920x319-ancient-debris-barter-datapack-banner.png)
 ## Welcome to the Ancient Debris Barter Datapack wiki!
 
 _Ancient Debris Barter_ is a Datapack designed for the [Advanced Netherite](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite) mod made by Autovw.
